@@ -1,0 +1,26 @@
+{
+  "name": "aitdd",
+  "version": "1.0.0",
+  "description": "自身の学習したい分野に応じて機能を追加。",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:e2e",
+    "test:e2e": "cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ren-Kawa/AITDD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ren-Kawa/AITDD/issues"
+  },
+  "homepage": "https://github.com/Ren-Kawa/AITDD#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "playwright": "^1.66.1"
+  }
+}
