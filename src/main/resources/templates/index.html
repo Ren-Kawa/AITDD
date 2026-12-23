@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Todoリスト</title>
+</head>
+<body>
+	<main>
+		<h1>Todoリスト</h1>
+
+		<form action="/todos" method="post">
+			<label for="todo-title">Todo</label>
+			<input id="todo-title" name="title" type="text" maxlength="200" required>
+			<button type="submit">追加</button>
+		</form>
+
+		<p th:if="${error}" th:text="${error}" role="alert"></p>
+
+		<h2>一覧</h2>
+		<ul aria-label="Todo一覧">
+			<li th:each="todo : ${todos}" th:text="${todo}"></li>
+			<li th:if="${#lists.isEmpty(todos)}">Todoはまだありません。</li>
+		</ul>
+	</main>
+</body>
+</html>
