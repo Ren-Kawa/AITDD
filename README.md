@@ -17,6 +17,22 @@ JDK 25以上を使用します。JDK 27でも実行できます。Maven Wrapper�
 .\mvnw.cmd test
 ```
 
+## E2Eテストの実行
+
+まず別のターミナルでWebアプリを起動します。
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+アプリを起動したまま、もう一方のターミナルでGherkinシナリオを実行します。
+
+```powershell
+npm test
+```
+
+接続先を変更する場合は、`BASE_URL`環境変数を指定できます。既定値は `http://127.0.0.1:8080` です。
+
 ## Javaコードの構成
 
 Javaのパッケージ名は小文字にし、役割ごとに配置しています。

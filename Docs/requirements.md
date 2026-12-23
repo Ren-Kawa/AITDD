@@ -37,7 +37,7 @@ Feature: Todoの登録
 
 - WebアプリはJavaで実装し、Spring Bootを使用する。
 - Java 25を互換性の基準とし、より新しいJDKでも実行できる構成にする。
-- E2EテストはPlaywrightを使用し、Gherkinシナリオの実行にはCucumber.jsを候補とする。
+- E2EテストはPlaywrightを使用し、GherkinシナリオはCucumber.jsで実行する。
 - テストでは、画面を通じて利用者が確認できる結果を検証する。
 - テストはローカル環境で実行できるようにし、その後CIでも同じテストを実行する。
 
